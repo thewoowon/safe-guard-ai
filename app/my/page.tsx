@@ -202,7 +202,7 @@ const MyPage = () => {
               logout();
             } else {
               // window.location.href =
-              //   "https://api.sfgdai.com/oauth2/authorization/google";
+              //   "https://api.sfgdai.kro.kr/oauth2/authorization/google";
               useAuthStore.getState().setAccessToken("1");
               refetch();
               refetchReports();

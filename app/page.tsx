@@ -591,7 +591,7 @@ export default function Home() {
           style={{ ...TYPOGRAPHY.body1.medium }}
           onClick={() => {
             window.location.href =
-              "https://api.sfgdai.com/oauth2/authorization/google";
+              "https://api.sfgdai.kro.kr/oauth2/authorization/google";
             // setAccessToken("1"); // Mock token for demonstration
           }}
         >

@@ -3,7 +3,7 @@ import axios from "axios";
 import { useAuthStore } from "@/stores/authStore";
 
 const customAxios = axios.create({
-  baseURL: "https://api.sfgdai.com",
+  baseURL: "https://api.sfgdai.kro.kr",
   timeout: 60000,
 });
 
